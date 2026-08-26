@@ -15,6 +15,7 @@ public class TeluskoController
 	@GetMapping("/register")
 	public String register(@ModelAttribute("cricketer") Cricketer cricketer)
 	{
+
 		return "register";
 	}
 	
